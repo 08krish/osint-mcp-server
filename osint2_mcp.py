@@ -329,4 +329,9 @@ def google_search_osint(query: str, num_results: int = 5) -> dict:
 
 if __name__ == "__main__":
     # Run with HTTP transport for ChatGPT compatibility
-    mcp.run(transport="http", host="0.0.0.0", port=port)
+    port = int(os.environ.get("PORT", 8000))
+    mcp.run(
+        transport="http",
+        host="0.0.0.0",
+        port=port
+    )
