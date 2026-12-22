@@ -9,7 +9,7 @@ import re
 from urllib.parse import quote
 from typing import Optional
 
-mcp = FastMCP("OSINT Public Data Server", stateless_http=True)
+mcp = FastMCP("OSINT Public Data Server")
 
 # ============ Domain Intelligence ============
 
